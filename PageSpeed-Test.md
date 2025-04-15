@@ -19,3 +19,5 @@ De performance van de mobiele telefoon is wat slechter dit was ook al te zien op
 
 Als je naar de treemap van de website kijkt zie je dat er veel scripts staan die geladen moeten worden dit komt omdat het met wie is gemaakt. Dit aantal kan naar beneden worden gebracht door onnodige javascript weg te laten.
 
+Verder zijn er weinig grote verschillen met de LightHouse test.
+
