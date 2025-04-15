@@ -18,6 +18,8 @@ Er staat genoteerd dat de foto het grootste element is om in te laden (LCP). Dus
 
 Ook zijn er problemen met de server laad tijd.
 
+In de DOM zitten teveel elementen waardoor het laden van de pagina langer duurt.
+
 **_Oplossingen_**
 Een oplossing zou kunnen zijn om de image in de DOM te zetten en niet overbodig CSS te schrijven. Als je naar de HTML kijkt van de website zie je dat veel is ingeladen via stylesheets. Dit zou makkelijker kunnen.
 
